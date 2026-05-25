@@ -3,8 +3,6 @@
 ## Overview
 The Lead Management System is a Salesforce-based CRM application designed to streamline customer and opportunity tracking. The project automates lead handling processes, improves workflow efficiency, and provides analytical insights through dashboards and reports.
 
----
-
 ## Features
 - Lead and Opportunity Tracking
 - Workflow Automation using Apex Triggers
@@ -14,8 +12,6 @@ The Lead Management System is a Salesforce-based CRM application designed to str
 - Automated Lead Status Updates
 - Improved Data Visibility and Management
 
----
-
 ## Technologies Used
 - Salesforce CRM
 - Apex
@@ -23,8 +19,6 @@ The Lead Management System is a Salesforce-based CRM application designed to str
 - SOQL
 - Validation Rules
 - Salesforce Reports & Dashboards
-
----
 
 ## Modules
 ### 1. Lead Management
@@ -43,34 +37,11 @@ The Lead Management System is a Salesforce-based CRM application designed to str
 - Responsive UI using Lightning Web Components
 - Easy navigation and user-friendly design
 
----
-
-## Project Structure
-salesforce-lead-management-system/
-│
-├── force-app/
-│ ├── main/
-│ │ ├── default/
-│ │ │ ├── classes/
-│ │ │ ├── lwc/
-│ │ │ ├── triggers/
-│ │ │ ├── objects/
-│ │ │ └── dashboards/
-│
-├── screenshots/
-├── README.md
-├── sfdx-project.json
-└── package.json
-
----
-
 ## Future Enhancements
 - AI-based lead prediction
 - Email integration
 - Customer support chatbot
 - Mobile application support
-
----
 
 ## Author
 Chakri N
